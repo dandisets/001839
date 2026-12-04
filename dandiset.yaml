@@ -39,9 +39,9 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: surgical technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 111502338674
-  numberOfFiles: 708
-  numberOfSubjects: 72
+  numberOfBytes: 112771064760
+  numberOfFiles: 723
+  numberOfSubjects: 74
   schemaKey: AssetsSummary
   species:
   - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
@@ -56,10 +56,10 @@ assetsSummary:
 citation: Keyes, Laurel; Jia, Caroline; Tran, Andrea; Nono, Nathaniel N.; Aloboudi,
   Faith; Say, Ella; Thao, Nick; Arinel, Minel; O'Neil, Darik A.; Cressy, Jianna; Joo,
   Bitna; Stokes, Eric G.; Lee, Christopher R. ; Batra, Kanha; Nguyen, Amanda; Bal,
-  Aneesh; Delahanty, Jeremy; Chan, May G. ; Patel, Reesha R.; Wichmann, Romy; Taschbach,
-  Felix; Li, Yulong; Pereira, Talmo D.; Li, Hao; Tye, Kay M.; Geng, Lan (2026) Data
-  supporting "Social Exclusion Amplifies Behavioral Responses to Physical Pain via
-  Insular Neuromodulation" (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001839/draft
+  Aneesh; Delahanty, Jeremy; Chan, May G. ; Patel, Reesha R.; Wichmann, Romy; Geng,
+  Lan; Li, Yulong; Pereira, Talmo D.; Li, Hao; Tye, Kay M. (2026) Data supporting
+  "Social Exclusion Amplifies Behavioral Responses to Physical Pain via Insular Neuromodulation"
+  (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001839/draft
 contributor:
 - affiliation: []
   email: lkeyes@salk.edu
@@ -176,9 +176,8 @@ contributor:
   roleName:
   - dcite:Author
   schemaKey: Person
-- identifier: 0000-0001-5345-5787
-  includeInCitation: true
-  name: Taschbach, Felix
+- includeInCitation: true
+  name: Geng, Lan
   roleName:
   - dcite:Author
   schemaKey: Person
@@ -240,21 +239,16 @@ contributor:
   roleName:
   - dcite:Funder
   schemaKey: Organization
-- includeInCitation: true
-  name: Geng, Lan
-  roleName:
-  - dcite:Author
-  schemaKey: Person
 dateCreated: '2026-05-12T23:02:01.488781+00:00'
-description: "This dataset contains calcium imaging, simultaneous behavioral data,
+description: 'This dataset contains calcium imaging, simultaneous behavioral data,
   and fiber photometry data from male mice in NWB format.  The calcium imaging was
   performed in the anterior insular cortex (aIC) and simultaneously recorded behavioral
   data were obtained during a social exclusion task. Fiber photometry was used to
   capture oxytocinergic, dopaminergic and endocannabinoid dynamics within the aIC
   while mice underwent the same social exclusion task or a secondary task to monitor
   responses to either innocuous or nociceptive stimuli.  See preprint for protocol
-  details: Jia, C. et al. \"Social Exclusion Amplifies Behavioral Responses to Physical
-  Pain via Insular Neuromodulation\" bioRxiv, 2025.05.09. https://www.biorxiv.org/content/10.1101/2025.05.09.653162v1.\n"
+  details: Jia, C. et al. "Social Exclusion Amplifies Behavioral Responses to Physical
+  Pain via Insular Neuromodulation" bioRxiv, 2025.05.09. https://www.biorxiv.org/content/10.1101/2025.05.09.653162v.'
 ethicsApproval: []
 id: DANDI:001839/draft
 identifier: DANDI:001839
