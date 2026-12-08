@@ -10,20 +10,8 @@ about:
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
-acknowledgement: 'This work was supported by the Machine Shop of the Salk Institute
-  and Bryan Nielsen. This preprint used the zHenriquesLab template for Overleaf and
-  diagrams from Biorender. Funding: Salk Institute for Biological Sciences (KMT) HHMI
-  (KMT) Kavli Foundation (KMT) Clayton Foundation (KMT) Dolby Family Fund (KMT) NIMH
-  R01-MH115920 (KMT) NIMH R37-MH102441 (KMT) NICCIH Pioneer Award DP1-AT009925 (KMT)
-  Salk Women in Science (CJ) NIMH 1RF1MH132653-01 (TDP) NIDA R00DA055111 (HL) Author
-  Contributions: Conceptualization: CJ, KMT Stereotaxic Surgeries: CJ, AT Behavioral
-  Experiments: CJ, AT, FA, NT, ES, NNN Fiber Photometry and Calcium Imaging Experiments:
-  CJ, AT, FA, AN SLEAP automated pose tracking analysis: CJ, MGC, AT, FA, NT, ES,
-  NNN Keypoint-Moseq Analysis: CJ, ES Histological Verification: CJ, AT, FA, ES, NT
-  Code Scripts: CRL, RRP, KB, JD, LRK Intellectual contributions: FT, KB, RW, MKB,
-  TDP, HL AlphaClass architecture: AB Data analysis: CJ, AT, ES, NT, FA, AN Data preparation
-  and sharing: CJ, AT, RW, LRK Materials: YL Writing – original draft: CJ, KMT Writing
-  – review and editing: all authors contributed to editing the manuscript'
+acknowledgement: This work was supported by the Machine Shop of the Salk Institute
+  and B. Nielsen, and intellectual contributions by F. Taschbach and M. Benna.
 assetsSummary:
   approach:
   - name: microscopy approach; cell population imaging
@@ -245,11 +233,13 @@ description: 'This dataset contains calcium imaging, simultaneous behavioral dat
   performed in the anterior insular cortex (aIC) and simultaneously recorded behavioral
   data were obtained during a social exclusion task. Fiber photometry was used to
   capture oxytocinergic, dopaminergic and endocannabinoid dynamics within the aIC
-  while mice underwent the same social exclusion task or a secondary task to monitor
-  responses to either innocuous or nociceptive stimuli.  See preprint for protocol
-  details: Jia, C. et al. "Social Exclusion Amplifies Behavioral Responses to Physical
-  Pain via Insular Neuromodulation" bioRxiv, 2025.05.09. https://www.biorxiv.org/content/10.1101/2025.05.09.653162v.'
-ethicsApproval: []
+  while mice underwent the same social exclusion task, a one mouse task, a tone-only
+  task, a free access task or a secondary task to monitor responses to either innocuous
+  or nociceptive stimuli.  See preprint for protocol details: Jia, C. et al. "The
+  insular cortex tracks the socially-inferred value of  inaccessible reward" bioRxiv,
+  2025.05.09. https://www.biorxiv.org/content/10.1101/2025.05.09.653162.'
+ethicsApproval:
+- {}
 id: DANDI:001839/draft
 identifier: DANDI:001839
 keywords:
