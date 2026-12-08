@@ -75,7 +75,8 @@ contributor:
   roleName:
   - dcite:Author
   schemaKey: Person
-- includeInCitation: true
+- identifier: 0009-0006-9332-7572
+  includeInCitation: true
   name: Aloboudi, Faith
   roleName:
   - dcite:DataCollector
@@ -228,18 +229,27 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
 dateCreated: '2026-05-12T23:02:01.488781+00:00'
-description: 'This dataset contains calcium imaging, simultaneous behavioral data,
-  and fiber photometry data from male mice in NWB format.  The calcium imaging was
-  performed in the anterior insular cortex (aIC) and simultaneously recorded behavioral
-  data were obtained during a social exclusion task. Fiber photometry was used to
-  capture oxytocinergic, dopaminergic and endocannabinoid dynamics within the aIC
-  while mice underwent the same social exclusion task, a one mouse task, a tone-only
-  task, a free access task or a secondary task to monitor responses to either innocuous
+description: 'This dataset contains in vivo calcium imaging recordings, simultaneous
+  behavioral data videos, and fiber photometry GRAB sensor data from male mice in
+  NWB formats.  The calcium imaging was performed in the anterior insular cortex (aIC)
+  and simultaneously recorded behavioral data were obtained during a social exclusion
+  task:  the FOMO task, where mice were trained to associate a cue with delivery of
+  a chocolate milkshake reward and then tested in one of four conditions: No Access
+  (reward inaccessible with no mice having access), Single Access (reward inaccessible
+  while one conspecific can access reward), Group Access (reward inaccessible while
+  three others can access reward), or Free Access (reward freely available while three
+  others can access reward). Fiber photometry was used to capture oxytocinergic, dopaminergic
+  and endocannabinoid dynamics within the aIC while mice underwent the same FOMO task,
+  immediately followed by a secondary task to monitor responses to either innocuous
   or nociceptive stimuli.  See preprint for protocol details: Jia, C. et al. "The
-  insular cortex tracks the socially-inferred value of  inaccessible reward" bioRxiv,
+  insular cortex tracks the socially-inferred value of inaccessible reward" bioRxiv,
   2025.05.09. https://www.biorxiv.org/content/10.1101/2025.05.09.653162.'
 ethicsApproval:
-- {}
+- contactPoint:
+    email: iacuc@salk.edu
+    schemaKey: ContactPoint
+  identifier: SIACUC18-00060
+  schemaKey: EthicsApproval
 id: DANDI:001839/draft
 identifier: DANDI:001839
 keywords:
@@ -255,8 +265,14 @@ manifestLocation:
 name: Data supporting "The insular cortex tracks the socially-inferred value of  inaccessible
   reward"
 protocol:
-- https://www.biorxiv.org/content/10.1101/2025.05.09.653162v1
+- https://www.biorxiv.org/content/10.1101/2025.05.09.653162
 relatedResource:
+- name: The insular cortex tracks the socially-inferred value of  inaccessible reward
+  relation: dcite:IsDescribedBy
+  repository: bioRxiv
+  resourceType: dcite:Preprint
+  schemaKey: Resource
+  url: https://www.biorxiv.org/content/10.1101/2025.05.09.653162
 - name: Social Exclusion Amplifies Behavioral Responses to Physical Pain via Insular
     Neuromodulation
   relation: dcite:IsPreviousVersionOf
@@ -264,12 +280,6 @@ relatedResource:
   resourceType: dcite:Preprint
   schemaKey: Resource
   url: https://www.biorxiv.org/content/10.1101/2025.05.09.653162v1
-- name: The insular cortex tracks the socially-inferred value of  inaccessible reward
-  relation: dcite:IsDescribedBy
-  repository: bioRxiv
-  resourceType: dcite:Preprint
-  schemaKey: Resource
-  url: https://www.biorxiv.org/content/10.1101/2025.05.09.653162
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.7.0
