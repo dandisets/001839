@@ -143,7 +143,8 @@ contributor:
   roleName:
   - dcite:Author
   schemaKey: Person
-- includeInCitation: true
+- identifier: 0000-0002-4200-3352
+  includeInCitation: true
   name: Delahanty, Jeremy
   roleName:
   - dcite:Author
