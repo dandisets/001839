@@ -58,7 +58,7 @@ citation: Keyes, Laurel; Jia, Caroline; Tran, Andrea; Nono, Nathaniel N.; Alobou
   Bitna; Stokes, Eric G.; Lee, Christopher R. ; Batra, Kanha; Nguyen, Amanda; Bal,
   Aneesh; Delahanty, Jeremy; Chan, May G. ; Patel, Reesha R.; Wichmann, Romy; Geng,
   Lan; Li, Yulong; Pereira, Talmo D.; Li, Hao; Tye, Kay M. (2026) Data supporting
-  "Social Exclusion Amplifies Behavioral Responses to Physical Pain via Insular Neuromodulation"
+  "The insular cortex tracks the socially-inferred value of  inaccessible reward"
   (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001839/draft
 contributor:
 - affiliation: []
@@ -262,11 +262,24 @@ license:
 - spdx:CC-BY-4.0
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/001839/versions/draft/assets/
-name: Data supporting "Social Exclusion Amplifies Behavioral Responses to Physical
-  Pain via Insular Neuromodulation"
+name: Data supporting "The insular cortex tracks the socially-inferred value of  inaccessible
+  reward"
 protocol:
 - https://www.biorxiv.org/content/10.1101/2025.05.09.653162v1
-relatedResource: []
+relatedResource:
+- name: Social Exclusion Amplifies Behavioral Responses to Physical Pain via Insular
+    Neuromodulation
+  relation: dcite:IsPreviousVersionOf
+  repository: bioRxiv
+  resourceType: dcite:Preprint
+  schemaKey: Resource
+  url: https://www.biorxiv.org/content/10.1101/2025.05.09.653162v1
+- name: The insular cortex tracks the socially-inferred value of  inaccessible reward
+  relation: dcite:IsDescribedBy
+  repository: bioRxiv
+  resourceType: dcite:Preprint
+  schemaKey: Resource
+  url: https://www.biorxiv.org/content/10.1101/2025.05.09.653162
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.7.0
