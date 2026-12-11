@@ -27,9 +27,10 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: surgical technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 105826947205
-  numberOfFiles: 713
-  numberOfSubjects: 76
+  numberOfBytes: 95259558743
+  numberOfFiles: 606
+  numberOfSamples: 1
+  numberOfSubjects: 75
   schemaKey: AssetsSummary
   species:
   - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
@@ -41,6 +42,7 @@ assetsSummary:
   - PlaneSegmentation
   - ProcessingModule
   - OpticalChannel
+  - RoiResponseSeries
 citation: Keyes, Laurel; Jia, Caroline; Tran, Andrea; Nono, Nathaniel N.; Aloboudi,
   Faith; Say, Ella; Thao, Nick; Arinel, Minel; O'Neil, Darik A.; Cressy, Jianna; Joo,
   Bitna; Stokes, Eric G.; Lee, Christopher R. ; Batra, Kanha; Nguyen, Amanda; Bal,
